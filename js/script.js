@@ -1,51 +1,126 @@
-const themeButton = document.getElementById("theme-toggle");
-
-const savedTheme = localStorage.getItem("theme");
-
-if (savedTheme === "dark") {
-    document.body.classList.add("dark-mode");
-    themeButton.textContent = "Light Mode";
-    themeButton.setAttribute("aria-pressed", "true");
+// Safe localStorage helpers (idk yt tutorial said it helpd with cached images & data)
+function readStorage(key) {
+    try {
+        return localStorage.getItem(key);
+    } catch (error) {
+        return null;
+    }
 }
 
-themeButton.addEventListener("click", function() {
+function writeStorage(key, value) {
+    try {
+        localStorage.setItem(key, value);
+    } catch (error) {
+    }
+}
 
-    document.body.classList.toggle("dark-mode");
+// Dark mode toggle
+const themeButton = document.getElementById("theme-toggle");
 
-    const isDark = document.body.classList.contains("dark-mode");
+function setTheme(isDark) {
+    document.body.classList.toggle("dark-mode", isDark);
+    themeButton.setAttribute("aria-pressed", String(isDark));
+}
 
-    if (isDark) {
-        themeButton.textContent = "Light Mode";
-        localStorage.setItem("theme", "dark");
+const savedTheme = readStorage("theme");
+const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+
+setTheme(savedTheme ? savedTheme === "dark" : prefersDark);
+
+themeButton.addEventListener("click", function () {
+    const isDark = !document.body.classList.contains("dark-mode");
+    setTheme(isDark);
+    writeStorage("theme", isDark ? "dark" : "light");
+});
+
+//Mobile nav hide on scroll down, show on scroll up, and always visible when on the home. 
+const nav = document.querySelector("nav");
+const homeSection = document.getElementById("home");
+const mobileQuery = window.matchMedia("(max-width: 768px)");
+const SCROLL_THRESHOLD = 5;
+let lastScrollY = window.scrollY;
+let navTicking = false;
+
+function updateNav() {
+    navTicking = false;
+    const currentY = window.scrollY;
+
+    if (!mobileQuery.matches) {
+        nav.classList.remove("nav-hidden");
+        lastScrollY = currentY;
+        return;
+    }
+
+    const delta = currentY - lastScrollY;
+    if (Math.abs(delta) < SCROLL_THRESHOLD) {
+        return;
+    }
+
+    const inHome = homeSection.getBoundingClientRect().bottom > nav.offsetHeight;
+
+    if (inHome || delta < 0) {
+        nav.classList.remove("nav-hidden");
     } else {
-        themeButton.textContent = "Dark Mode";
-        localStorage.setItem("theme", "light");
+        nav.classList.add("nav-hidden");
     }
 
-    themeButton.setAttribute("aria-pressed", isDark);
-});
+    lastScrollY = currentY;
+}
 
-// Update hash as user scrolls
-let t;
-window.addEventListener('scroll', () => {
-  clearTimeout(t);
-  t = setTimeout(() => {
-    const els = document.querySelectorAll('[id]');
-    let current = '';
-    els.forEach(el => {
-      if (el.getBoundingClientRect().top <= 100) current = el.id;
-    });
-    if (current && location.hash !== `#${current}`) {
-      history.replaceState(null, '', `#${current}`);
+window.addEventListener("scroll", function () {
+    if (!navTicking) {
+        navTicking = true;
+        window.requestAnimationFrame(updateNav);
     }
-  }, 100);
+}, { passive: true });
+
+// Reset when the screen size changes
+mobileQuery.addEventListener("change", function () {
+    nav.classList.remove("nav-hidden");
+    lastScrollY = window.scrollY;
 });
 
-// Restore position on load
-window.addEventListener('load', () => {
-  const hash = location.hash.slice(1);
-  if (hash) {
-    const el = document.getElementById(hash);
-    if (el) el.scrollIntoView();
-  }
+// Update hash and active nav link as the user scrolls
+const trackedSections = document.querySelectorAll(".park-home[id], .park-section[id]");
+const navAnchors = document.querySelectorAll("#nav-links a");
+let scrollTimer;
+
+window.addEventListener("scroll", function () {
+    clearTimeout(scrollTimer);
+    scrollTimer = setTimeout(function () {
+        let current = "";
+
+        trackedSections.forEach(function (section) {
+            if (section.getBoundingClientRect().top <= 100) {
+                current = section.id;
+            }
+        });
+
+        if (!current) {
+            return;
+        }
+
+        navAnchors.forEach(function (link) {
+            if (link.getAttribute("href") === "#" + current) {
+                link.setAttribute("aria-current", "true");
+            } else {
+                link.removeAttribute("aria-current");
+            }
+        });
+
+        if (location.hash !== "#" + current) {
+            history.replaceState(null, "", "#" + current);
+        }
+    }, 100);
+});
+
+// Restores position on load
+window.addEventListener("load", function () {
+    const hash = location.hash.slice(1);
+    if (hash) {
+        const target = document.getElementById(hash);
+        if (target) {
+            target.scrollIntoView();
+        }
+    }
 });

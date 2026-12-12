@@ -304,7 +304,7 @@ nav a:hover {
 }
 
 .park-nickname {
-    color: var(--heading-color);
+    color: var(--golden-color);
     font-style: italic;
     font-weight: bold;
 }
@@ -472,37 +472,47 @@ nav a:hover {
 
 @media (max-width: 768px) {
     nav {
-        padding: 8px 15px;
-    }
-
-    /* Menu toggle only takes over when JavaScript is running,
-       so the links stay visible if JS fails */
-    .js .menu-toggle {
-        display: inline-block;
-    }
-
-    .js nav ul {
-        display: none;
-        order: 3;
-        flex-basis: 100%;
         flex-direction: column;
-        align-items: flex-start;
-        gap: 12px;
+        justify-content: center;
+        gap: 2px;
+        padding: 8px 12px;
     }
 
-    .js nav ul.open {
-        display: flex;
+    .logo img {
+        height: 32px;
     }
 
-    /* Without JS, let the links wrap under the logo */
     nav ul {
-        flex-wrap: wrap;
-        gap: 12px 20px;
+        width: 100%;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 4px 0;
+        font-size: 0.85rem;
+    }
+
+    nav a {
+        white-space: nowrap;
+    }
+
+    #theme-toggle {
+        padding: 6px 14px;
+        font-size: 0.9rem;
+    }
+
+    nav.nav-hidden {
+        transform: translateY(-100%);
+        box-shadow: none;
+    }
+
+    nav.nav-hidden:focus-within {
+        transform: none;
     }
 
     .park-section {
         padding: 20px 15px;
         margin: 25px auto;
+        scroll-margin-top: 15px;
     }
 
     .park-image img {
@@ -511,6 +521,7 @@ nav a:hover {
 
     .park-expand {
         flex-direction: column;
+        flex-wrap: nowrap;
     }
 
     .park-expand > details {
