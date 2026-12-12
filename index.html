@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <!-- Metadata -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Explore three popular U.S. national parks: Great Basin, Redwoods, and Yellowstone.">
+        <title>National Parks Personal Website</title>
+
+        <link rel="icon" href="resources/favicon.ico" type="image/x-icon">
+
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="css/stylesheet.css">
+        <script src="js/script.js" defer></script>
+    </head>
+
+    <body>
+        <a class="skip-link" href="#main content">Skip to main content</a>
+
+        <!-- Navigation Panel -->
+        <nav aria-label="Main">
+            <div class="logo">
+                <img src="resources/logo.webp" alt="National Park Service logo" width="838" height="250">
+            </div>
+
+            <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+                Menu
+            </button>
+
+            <ul id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#gb">Great Basin</a></li>
+                <li><a href="#rw">Redwood</a></li>
+                <li><a href="#ys">Yellowstone</a></li>
+            </ul>
+
+            <button id="theme-toggle" type="button" aria-pressed="false">
+                Dark mode
+            </button>
+        </nav>
+
+        <!-- Main Page Content -->
+        <main id="main content">
+            <header id="home" class="park-home">
+                <div class="park-home-shade"></div>
+                <div class="park-home-content">
+                    <h1>Welcome to the <br><em>Great Outdoors</em></h1>
+                    <p>
+                        From steaming geysers to towering redwoods and alpine wonders, discover
+                        the natural landscapes that make up America's national parks.
+                    </p>
+                    <a href="#gb" class="button button-light">
+                        Start exploring the parks
+                    </a>
+                </div>
+            </header>
+
+            <!-- Great Basin Info -->
+            <section id="gb" class="park-section" aria-labelledby="gb-title">
+                <header>
+                    <h2 id="gb-title">Great Basin National Park</h2>
+                    <div class="park-meta">
+                        <p class="park-nickname">The Dark Sky Capital of the West</p>
+                        <p class="park-established">Established in 1986</p>
+                    </div>
+                </header>
+
+                <figure class="park-image">
+                    <img src="resources/GBstars.webp" alt="Bristlecone pine tree underneath the Great Basin's breathtaking starry night sky." loading="lazy" width="1200" height="688">
+                    <figcaption>Photo: Kelly Carrol, National Park Service</figcaption>
+                </figure>
+
+                <article class="park-info">
+                    <h3>Park Overview</h3>
+                    <p>
+                        <strong>Great Basin National Park</strong> is unlike its many
+                        prominent kin. Great Basin is a much more remote and isolated
+                        natural experience than you'd find at a more popular attraction.
+                        Because of this, and its seclusion from big cities, biodiversity
+                        thrives, as does the visibility of the starry night sky. This
+                        park has it all, from 10,000+ foot peaks to 1,000-year-old
+                        twisting Bristlecone pines. If you're looking for a backcountry
+                        worth exploring and cherishing, this is the National Park for you.
+                    </p>
+                </article>
+
+                <article class="park-info">
+                    <h3>Attractions</h3>
+                    <p>
+                        Some places that should make your trip itinerary
+                        include: the Lehman Caves, Wheeler Peak Scenic Drive and
+                        campgrounds, and the Lexington Arch. Lehman Caves offer a guided
+                        experience within the limestone depths of Nevada and is fun for
+                        the whole family. The Wheeler Peak Scenic Drive is a 12-mile paved
+                        road that climbs over 3,000 feet as you travel from the desert to
+                        the forested mountains. Lastly, Lexington Arch is located in the
+                        southern portion of the park. It is a highlight for hikers, as
+                        only gravel roads lead to it, but the hike is worth the view.
+                    </p>
+                </article>
+
+                <div class="park-expand">
+                    <details>
+                        <summary>
+                            <img src="resources/townsendsbigearedbat.webp" alt="A Townsend's Big Eared bat that is cautiously being held for recording purposes." loading="lazy" width="500" height="400">
+                            <span class="summary-label">Wildlife</span>
+                        </summary>
+                        <p>
+                            Great Basin is home to 61 species of mammals, 238 species of
+                            birds, 18 reptiles, 2 amphibians, and 8 fish species. Among the
+                            mammals are 10 different species of bats! The above image is of
+                            a Townsend's Big Eared bat, just one of those species.
+                        </p>
+                    </details>
+                    <details>
+                        <summary><span class="summary-label">Location</span></summary>
+                        <p>
+                            It's located in Nevada 290 miles north of Las Vegas near the
+                            Utah border. It spans and protects 77,180 acres of natural
+                            landscape.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>
+                            <img src="resources/bristleconepine.webp" alt="A lone bristlecone pine tree growing in high, dry elevation." loading="lazy" width="500" height="375">
+                            <span class="summary-label">Plants</span>
+                        </summary>
+                        <p>
+                            Great Basin sustains over 800 different plant species. Some
+                            key flora are the big sagebush, Singleleaf Pinyon pine,
+                            Engelmann spruce, and of course the Bristlecone pine,
+                            pictured above.
+                        </p>
+                    </details>
+                </div>
+
+                <footer class="park-footer">
+                    <p>Learn more on the <a href="https://www.nps.gov/grba/index.htm" class="nps-link">Great Basin National Park page at nps.gov</a>.</p>
+                </footer>
+            </section>
+
+            <!-- Redwood Info -->
+            <section id="rw" class="park-section" aria-labelledby="rw-title">
+                <header>
+                    <h2 id="rw-title">Redwood National and State Parks</h2>
+                    <div class="park-meta">
+                        <p class="park-nickname">The Redwood Forest</p>
+                        <p class="park-established">Established in 1968</p>
+                    </div>
+                </header>
+
+                <figure class="park-image">
+                    <img src="resources/RWtreeup.webp" alt="View looking upward surrounded by towering redwood trees." loading="lazy" width="1200" height="800">
+                    <figcaption>Photo: Steve Olson, National Park Service</figcaption>
+                </figure>
+
+                <article class="park-info">
+                    <h3>Park Overview</h3>
+                    <p>
+                        <strong>Redwood National and State Parks (RNSP)</strong> are
+                        a combination of several redwood state parks and the
+                        nationally recognized Redwood National Park. It extends through
+                        several parks including Del Norte Coast Redwoods, Jedediah Smith
+                        Redwoods, and Prairie Creek Redwoods. It is home to some of the
+                        world's oldest Redwood trees, many of which have survived through
+                        forest fires which strengthens their trunks. The RNSP was also
+                        classified as a UNESCO World Heritage Site in 1980, setting it
+                        apart from America's other national parks.
+                    </p>
+                </article>
+
+                <article class="park-info">
+                    <h3>Attractions</h3>
+                    <p>
+                        There are a few highlights that could help elevate your
+                        trip to the RNSP, such as Tall Trees Grove, Fern Canyon,
+                        and the Newton B. Drury Scenic Parkway. Tall Trees Grove
+                        is home to some of the park's tallest trees, which tower
+                        over you like behemoths. Fern Canyon is along a trail
+                        with a creek crossing and has 50-foot tall walls covered
+                        in ferns (Fun Fact: it was a film site during
+                        <em>The Lost World: Jurassic Park</em>). Lastly, Newton B.
+                        Drury Scenic Parkway is an 11-mile stretch of road that
+                        winds through the towering redwoods and fog. It is only
+                        open to passenger vehicles, so large trucks and RVs are
+                        not permitted.
+                    </p>
+                </article>
+
+                <div class="park-expand">
+                    <details>
+                        <summary>
+                            <img src="resources/rooseveltelk.webp" alt="Two Roosevelt elks looking at each other while they graze in a field." loading="lazy" width="500" height="375">
+                            <span class="summary-label">Wildlife</span>
+                        </summary>
+                        <p>
+                            It supports 66 mammals, 280 different bird species, and
+                            being coastal allows it to protect 188 fish species. The
+                            most often seen mammal is Roosevelt elk, but it is more
+                            common to spot bald eagles and red tail hawks as they dive
+                            for food. Above is an example of two Roosevelt elks that
+                            you may come upon here.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary><span class="summary-label">Location</span></summary>
+                        <p>
+                            The RNSP is located along the northern coast of California
+                            near the Oregon border. Together these parks protect
+                            over 139,000 acres, a significant portion of the world's
+                            remaining coastal redwoods.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>
+                            <img src="resources/antviewredwood.webp" alt="A view of a grove of redwoods from a creekbed covered in smooth river rocks and some sedge." loading="lazy" width="500" height="290">
+                            <span class="summary-label">Plants</span>
+                        </summary>
+                        <p>
+                            The RNSP is of course the home of many coastal redwoods,
+                            however it also supports many other flora within its ecosystem.
+                            Douglas-fir and Tanoak are two other trees it supports while
+                            the forest floor is populated with Sword Ferns and Huckleberry.
+                            The image shows some of the local creekbed flora sedge and
+                            300-foot Redwoods.
+                        </p>
+                    </details>
+                </div>
+
+                <footer class="park-footer">
+                    <p>
+                        Learn more on the
+                        <a href="https://www.nps.gov/redw/index.htm" class="nps-link">Redwood National and State Parks page at nps.gov</a>.
+                    </p>
+                </footer>
+            </section>
+
+            <!-- Yellowstone Info -->
+            <section id="ys" class="park-section" aria-labelledby="ys-title">
+                <header>
+                    <h2 id="ys-title">Yellowstone National Park</h2>
+                    <div class="park-meta">
+                        <p class="park-nickname">America's First National Park</p>
+                        <p class="park-established">Established in 1872</p>
+                    </div>
+                </header>
+
+                <figure class="park-image">
+                    <img src="resources/YSsunset.webp" alt="Sun setting over a mountain range at Yellowstone National Park." loading="lazy" width="1200" height="800">
+                    <figcaption>Photo: Jacob W. Frank, National Park Service</figcaption>
+                </figure>
+
+                <article class="park-info">
+                    <h3>Park Overview</h3>
+                    <p>
+                        <strong>Yellowstone National Park</strong> was the first National Park
+                        established by the U.S. government to protect natural landscapes from
+                        development. It is home to numerous natural hot springs, active geysers,
+                        and other geothermal features, with the most famous being Old Faithful.
+                        Its ecosystem is vast and is a major attraction of the park, providing
+                        a home to many different fish, birds, and mammals, some of which migrate
+                        through the area throughout the year.
+                    </p>
+                </article>
+
+                <article class="park-info">
+                    <h3>Attractions</h3>
+                    <p>
+                        Yellowstone has many different sites to see and explore, including Old
+                        Faithful and the Upper Geyser Basin, Tower Fall and Lamar Valley, and the
+                        Fairy Falls Trail. Old Faithful is by far the most prominent of the geysers
+                        in Yellowstone and erupts approximately every 90 minutes, so visitors
+                        generally won't have to wait long. The Upper Geyser Basin, where it resides,
+                        also has many other geothermal features, such as Castle Geyser. Tower Fall
+                        is a 130-foot high waterfall surrounded by two basalt pillars and overlooks
+                        Lamar Valley. Lamar Valley is a wide grassy plain and the main hub for
+                        Yellowstone's wildlife. Depending on the time of year, you can see hundreds of
+                        bison, elk, and even grizzly bears within the valley. Fairy Falls Trail is
+                        great for hikers of all experience levels, as it is a beginner friendly 5-mile
+                        hike that leads to a 200-foot-waterfall. Additionally, it has a detour path
+                        that leads to yet another beautiful view from the Grand Prismatic Overlook.
+                    </p>
+                </article>
+
+                <div class="park-expand">
+                    <details>
+                        <summary>
+                            <img src="resources/cinnamonbear.webp" alt="A Cinnamon bear looking around while migrating through the park." loading="lazy" width="500" height="303">
+                            <span class="summary-label">Wildlife</span>
+                        </summary>
+                        <p>
+                            It is home to 67 different mammals, almost 300 bird species, 6 reptiles
+                            and 16 fish species. The most common are elk, bison, mule deer, beaver, 
+                            and yellow-bellied marmot. Grizzlies and black bears also rule as the 
+                            area's top predators. The image above shows a Cinnamon bear, a less 
+                            known species that resides in Yellowstone.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary><span class="summary-label">Location</span></summary>
+                        <p>
+                            Yellowstone National Park is located primarily in the
+                            northwest corner of Wyoming, with pieces crossing the
+                            Montana and Idaho borders. It spans 2,219,774 acres
+                            of protected land (<strong>HUGE</strong>).
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>
+                            <img src="resources/basalmroot.webp" alt="A patch of balsamroot flourishing within Yellowstone valley." loading="lazy" width="500" height="333">
+                            <span class="summary-label">Plants</span>
+                        </summary>
+                        <p>
+                            Yellowstone's wildlife depends on a wide variety of plants, 
+                            including many wildflowers. Three plants that are only
+                            found in the park are Ross's bentgrass, Yellowstone sand
+                            verbena, and Yellowstone sulfur wild buckwheat. The image is
+                            of some balsamroot, a native wildflower to the park.
+                        </p>
+                    </details>
+                </div>
+
+                <footer class="park-footer">
+                    <p>
+                        Learn more on the
+                        <a href="https://www.nps.gov/yell/index.htm" class="nps-link">Yellowstone National Park page at nps.gov</a>.
+                    </p>
+                </footer>
+            </section>
+        </main>
+
+        <!-- Page Footer -->
+        <footer class="page-footer">
+            <p>This website was created as a student project for educational purposes. NPS is not affiliated with or endorsing this work.<br>
+                If you have any questions, feel free to <a href="mailto:janderson3@ualr.edu" class="nps-link">email the website creator at janderson3@ualr.edu</a>.<br>
+                <small> All images are publicly sourced from
+                <a href="https://www.nps.gov" class="nps-link">the National Park Service website (nps.gov)</a>. Card photos: NPS, photographers listed on each park's nps.gov gallery.</small>
+            </p>
+        </footer>
+
+    </body>
+</html>

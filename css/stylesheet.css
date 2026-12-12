@@ -1,0 +1,551 @@
+/* =================================
+   DESIGN TOKENS
+================================= */
+
+:root {
+    color-scheme: light;
+
+    --page-bg: #f4f1e8;
+    --home-header: #d4ddcf;
+    --text-color: #303a32;
+    --button-text: #314a3c;
+    --section-bg: #fffdf7;
+    --heading-color: #344e3b;
+    --golden-color: #a17b40;
+    --bright-golden-color: #d8bd83;
+    --golden-hover: #e8d7ab;
+    --card-bg: #f0eee5;
+    --border-color: #627c5c;
+    --link-color: #3f5a33;
+    --link-hover: #7a5a26;
+    --muted-color: #5a5a5a;
+    --footer-text: #e9e6dc;
+    --footer-bg: #263f32;
+    --nav-bg: #2f4a38;
+    --focus-color: #0b57d0;
+}
+
+body.dark-mode {
+    color-scheme: dark;
+
+    --page-bg: #1c2721;
+    --text-color: #e2e8df;
+    --section-bg: #29382f;
+    --heading-color: #c4d5bd;
+    --card-bg: #35463a;
+    --border-color: #718b6b;
+    --link-color: #b3cda5;
+    --link-hover: #e8d7ab;
+    --muted-color: #c4cbc1;
+    --focus-color: #ffd966;
+}
+
+/* =================================
+   GLOBAL STYLES
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--page-bg);
+    color: var(--text-color);
+    font-family: "DM Sans", sans-serif;
+    line-height: 1.65;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+img {
+    max-width: 100%;
+}
+
+h1 {
+    color: var(--home-header);
+    font-size: clamp(2.75rem, 9vw, 7rem);
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 400;
+    line-height: 1.2em;
+    letter-spacing: -.035em;
+    display: block;
+}
+
+h1 em {
+    color: var(--golden-color);
+    letter-spacing: -.025em;
+}
+
+h2 {
+    color: var(--heading-color);
+    font-size: 2rem;
+}
+
+h3 {
+    color: var(--heading-color);
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+/* Visible keyboard focus for every interactive element */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+    outline: 3px solid var(--focus-color);
+    outline-offset: 3px;
+}
+
+/* Skip link: hidden until focused */
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    z-index: 200;
+    padding: 10px 16px;
+    background-color: var(--bright-golden-color);
+    color: var(--button-text);
+    font-weight: bold;
+    border-radius: 0 0 6px 6px;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* =================================
+   NAVIGATION
+================================= */
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 25px;
+    background-color: var(--nav-bg);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+nav :focus-visible {
+    outline-color: #ffd966;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+    object-fit: contain;
+    filter: invert(100%);
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    padding: 10px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: var(--bright-golden-color);
+    text-decoration: underline;
+}
+
+/* Buttons in the nav */
+#theme-toggle,
+.menu-toggle {
+    background-color: var(--bright-golden-color);
+    color: var(--button-text);
+    border: none;
+    border-radius: 5px;
+    padding: 8px 12px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#theme-toggle:hover,
+.menu-toggle:hover {
+    background-color: var(--golden-hover);
+}
+
+/* Menu button only appears on small screens */
+.menu-toggle {
+    display: none;
+}
+
+/* =================================
+   PAGE HEADER (HERO)
+================================= */
+
+.park-home {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background: var(--button-text) url('../resources/moonoveralaskarange.webp') center / cover no-repeat;
+}
+
+.park-home-shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(13, 31, 24, .82), rgba(13, 31, 24, .25) 70%), linear-gradient(0deg, rgba(13, 31, 24, .32), transparent 45%);
+}
+
+.park-home-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    width: min(90%, 800px);
+    margin: auto;
+}
+
+.park-home-content > p {
+    color: var(--home-header);
+    font-size: 1.05rem;
+    margin-bottom: 25px;
+}
+
+.park-home :focus-visible {
+    outline-color: #fff;
+}
+
+.button {
+    display: inline-flex;
+    gap: 22px;
+    align-items: center;
+    text-decoration: none;
+    padding: 13px 20px;
+    font-size: .95rem;
+    font-weight: 700;
+    transition: transform .2s, background .2s;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+}
+
+.button-light {
+    color: var(--button-text);
+    background: var(--bright-golden-color);
+    border-radius: 4px;
+}
+
+.button-light:hover {
+    background: var(--golden-hover);
+}
+
+/* Decorative arrow (generated content, not read as text) */
+.button-light::after {
+    content: "\2193";
+    content: "\2193" / "";
+}
+
+/* =================================
+   PARK SECTIONS
+================================= */
+
+.park-section {
+    background-color: var(--section-bg);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 35px;
+    text-align: center;
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    scroll-margin-top: 70px;
+}
+
+/* =================================
+   PARK HEADERS
+================================= */
+
+.park-meta {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px 25%;
+    flex-wrap: wrap;
+    font-size: 1rem;
+    margin: auto;
+}
+
+.park-nickname {
+    color: var(--heading-color);
+    font-style: italic;
+    font-weight: bold;
+}
+
+.park-established {
+    color: var(--muted-color);
+    font-weight: bolder;
+}
+
+/* =================================
+   PARK IMAGES
+================================= */
+
+.park-image {
+    margin: 25px 0;
+}
+
+.park-image img {
+    display: block;
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 50px;
+}
+
+.park-image figcaption {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    color: var(--muted-color);
+    font-style: italic;
+}
+
+/* =================================
+   PARK TEXT
+================================= */
+
+.park-info {
+    width: 100%;
+}
+
+.park-info p {
+    text-align: left;
+    font-size: 1rem;
+    max-width: 75ch;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Expandable content container */
+.park-expand {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    margin: 25px auto;
+    gap: 25px;
+}
+
+/* Dropdown cards */
+.park-expand > details {
+    flex: 1 1 250px;
+    min-width: 0;
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+    border: 3px dashed var(--border-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+}
+
+.park-expand summary {
+    cursor: pointer;
+    text-align: center;
+    font-weight: bold;
+    list-style: none;
+}
+
+.park-expand summary::-webkit-details-marker {
+    display: none;
+}
+
+.park-expand summary img {
+    display: block;
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 25px;
+    margin-bottom: 8px;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.park-expand summary:hover img,
+.park-expand summary:focus-visible img {
+    transform: scale(1.03);
+    opacity: 0.85;
+}
+
+/* Visible label + arrow so users know the card expands */
+.summary-label::after {
+    content: " \25BE";
+    content: " \25BE" / "";
+}
+
+.park-expand details[open] .summary-label::after {
+    content: " \25B4";
+    content: " \25B4" / "";
+}
+
+.park-expand details p {
+    margin-top: 12px;
+}
+
+/* =================================
+   NPS LINKS
+================================= */
+
+.park-footer {
+    text-align: center;
+    font-size: 0.9rem;
+    margin-top: 25px;
+}
+
+.nps-link {
+    color: var(--link-color);
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.nps-link:hover {
+    color: var(--link-hover);
+}
+
+/* =================================
+   PAGE FOOTER
+================================= */
+
+.page-footer {
+    background-color: var(--footer-bg);
+    color: var(--footer-text);
+    text-align: center;
+    padding: 25px 15px;
+    max-width: 100%;
+    margin: auto;
+    font-size: 0.9rem;
+}
+
+.page-footer .nps-link {
+    color: var(--bright-golden-color);
+}
+
+.page-footer .nps-link:hover {
+    color: #fff;
+}
+
+.page-footer :focus-visible {
+    outline-color: #ffd966;
+}
+
+/* =================================
+   RESPONSIVE LAYOUT
+================================= */
+
+@media (max-width: 768px) {
+    nav {
+        padding: 8px 15px;
+    }
+
+    /* Menu toggle only takes over when JavaScript is running,
+       so the links stay visible if JS fails */
+    .js .menu-toggle {
+        display: inline-block;
+    }
+
+    .js nav ul {
+        display: none;
+        order: 3;
+        flex-basis: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .js nav ul.open {
+        display: flex;
+    }
+
+    /* Without JS, let the links wrap under the logo */
+    nav ul {
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .park-section {
+        padding: 20px 15px;
+        margin: 25px auto;
+    }
+
+    .park-image img {
+        border-radius: 20px;
+    }
+
+    .park-expand {
+        flex-direction: column;
+    }
+
+    .park-expand > details {
+        flex: 1 1 auto;
+    }
+
+    .park-meta {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+}
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    .button:hover,
+    .park-expand summary:hover img,
+    .park-expand summary:focus-visible img {
+        transform: none;
+    }
+}
