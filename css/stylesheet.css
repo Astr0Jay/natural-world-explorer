@@ -2,23 +2,19 @@
     color-scheme: light;
 
     --page-bg: #f4f1e8;
-    --home-header: #d4ddcf;
     --text-color: #303a32;
-    --button-text: #2f4a38;
     --section-bg: #fffdf7;
     --heading-color: #344e3b;
-    --golden-color: #6D532C;
-    --bright-golden-color: #d8bd83;
     --golden-hover: #e8d7ab;
     --card-bg: #f0eee5;
     --border-color: #627c5c;
-    --link-color: #3f5a33;
+    --link-color: #9e7532;
     --link-hover: #7a5a26;
     --muted-color: #5a5a5a;
-    --footer-text: #e9e6dc;
-    --footer-bg: #263f32;
-    --nav-bg: #2f4a38;
     --focus-color: #0b57d0;
+    --theme-toggle-bg: #000;
+    --theme-toggle-hover: #777;
+    --theme-toggle-text: #fff;
 }
 
 body.dark-mode {
@@ -26,18 +22,17 @@ body.dark-mode {
 
     --page-bg: #1c2721;
     --text-color: #e2e8df;
-    --button-text: #d8bd83;
     --section-bg: #2f4a38;
     --heading-color: #c4d5bd;
-    --golden-color: #D9C1A0;
-    --bright-golden-color: #314a3c;
+    --golden-hover: #3c5a49;
     --card-bg: #35463a;
     --border-color: #718b6b;
     --link-color: #b3cda5;
     --link-hover: #e8d7ab;
     --muted-color: #c4cbc1;
-    --nav-bg: #d8bd83;
     --focus-color: #ffd966;
+    --theme-toggle-bg: #fff;
+    --theme-toggle-text: #000;
 }
 
 * {
@@ -63,7 +58,7 @@ img {
 }
 
 h1 {
-    color: var(--home-header);
+    color: #d4ddcf;
     font-size: clamp(2.75rem, 9vw, 7rem);
     font-family: "Playfair Display", Georgia, serif;
     font-weight: 400;
@@ -83,7 +78,7 @@ h2 {
 }
 
 h3 {
-    color: var(--golden-color);
+    color: #b9a270;
     font-style: italic;
     font-size: 1.2rem;
     font-weight: 600;
@@ -118,8 +113,8 @@ summary:focus-visible {
     left: 10px;
     z-index: 200;
     padding: 10px 16px;
-    background-color: var(--bright-golden-color);
-    color: var(--button-text);
+    background-color: #d8bd83;
+    color: #2f4a38;
     font-weight: bold;
     border-radius: 0 0 6px 6px;
 }
@@ -135,7 +130,7 @@ nav {
     align-items: center;
     gap: 10px;
     padding: 5px 25px;
-    background-color: var(--nav-bg);
+    background-color: #2f4a38;
     position: sticky;
     top: 0;
     z-index: 100;
@@ -143,7 +138,7 @@ nav {
 }
 
 nav :focus-visible {
-    outline-color: #ffd966;
+    outline-color: var(--focus-color);
 }
 
 .logo {
@@ -168,20 +163,20 @@ nav ul {
 }
 
 nav a {
-    color: #fff;
+    color: #b9a270;
     text-decoration: none;
     font-weight: bold;
     transition: color 0.2s ease;
 }
 
 nav a:hover {
-    color: var(--bright-golden-color);
+    color: #d8bd83;
     text-decoration: underline;
 }
 
 #theme-toggle {
-    background-color: var(--bright-golden-color);
-    color: var(--button-text);
+    background-color: var(--theme-toggle-bg);
+    color: var(--theme-toggle-text);
     border: none;
     border-radius: 5px;
     padding: 8px 12px;
@@ -195,7 +190,7 @@ nav a:hover {
 }
 
 #theme-toggle:hover {
-    background-color: var(--golden-hover);
+    background-color: var(--theme-toggle-hover);
 }
 
 
@@ -207,7 +202,7 @@ nav a:hover {
     align-items: center;
     position: relative;
     overflow: hidden;
-    background: var(--button-text) url('../images/moonoveralaskarange.webp') center / cover no-repeat;
+    background: #2f4a38 url('../images/moonoveralaskarange.webp') center / cover no-repeat;
 }
 
 .park-home-shade {
@@ -228,7 +223,7 @@ nav a:hover {
 }
 
 .park-home-content > p {
-    color: var(--home-header);
+    color: #d4ddcf;
     font-size: 1.05rem;
     margin-bottom: 25px;
 }
@@ -253,13 +248,14 @@ nav a:hover {
 }
 
 .button-light {
-    color: var(--button-text);
-    background: var(--bright-golden-color);
+    color: #2f4a38;
+    background: #d8bd83;
     border-radius: 4px;
 }
 
 .button-light:hover {
-    background: var(--golden-hover);
+    background: #f0d291;
+    color: #4c795b
 }
 
 .button-light::after {
@@ -405,8 +401,8 @@ nav a:hover {
 }
 
 .page-footer {
-    background-color: var(--footer-bg);
-    color: var(--footer-text);
+    background-color: #263f32;
+    color: #e9e6dc;
     text-align: center;
     padding: 25px 15px;
     max-width: 100%;
@@ -415,11 +411,11 @@ nav a:hover {
 }
 
 .page-footer .nps-link {
-    color: var(--bright-golden-color);
+    color: var(--link-color);
 }
 
 .page-footer .nps-link:hover {
-    color: #fff;
+    color: var(--link-hover);
 }
 
 .page-footer :focus-visible {
