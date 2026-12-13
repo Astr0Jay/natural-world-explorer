@@ -7,41 +7,35 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="Explore three popular U.S. national parks: Great Basin, Redwoods, and Yellowstone.">
         <title>National Parks Personal Website</title>
-
         <link rel="icon" href="images/favicon.ico" type="image/x-icon">
-
         <!-- Fonts -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
+        <!-- Stylesheets -->
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Playfair+Display:wght@400;700&display=swap">
         <link rel="stylesheet" href="css/stylesheet.css">
-        
+        <!-- Javascript -->
         <script src="js/script.js" defer></script>
     </head>
 
     <body>
-        <a class="skip-link" href="#main-content">Skip to main content</a>
-
         <!-- Navigation Panel -->
+        <a class="skip-link" href="#main-content">Skip to main content</a>
         <nav aria-label="Main">
             <div class="logo">
                 <a href="https://www.nps.gov">
                     <img src="images/logo.webp" alt="National Park Service logo distorted by inverted colors and vertically flipped to avoid direct association." width="838" height="250">
                 </a>
             </div>
-
             <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
                 Menu
             </button>
-
             <ul id="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#gb">Great Basin</a></li>
                 <li><a href="#rw">Redwood</a></li>
                 <li><a href="#ys">Yellowstone</a></li>
             </ul>
-
             <button id="theme-toggle" type="button">
                 Dark mode
             </button>
@@ -72,12 +66,10 @@
                         <p class="park-established">Established in 1986</p>
                     </div>
                 </header>
-
                 <figure class="park-image">
                     <img src="images/gbstars.webp" alt="Bristlecone pine tree underneath the Great Basin's breathtaking starry night sky." loading="lazy" width="1200" height="688">
                     <figcaption>Photo: Kelly Carrol, National Park Service</figcaption>
                 </figure>
-
                 <article class="park-info">
                     <h3>Park Overview</h3>
                     <p>
@@ -91,7 +83,6 @@
                         worth exploring and cherishing, this is the National Park for you.
                     </p>
                 </article>
-
                 <article class="park-info">
                     <h3>Attractions</h3>
                     <p>
@@ -106,7 +97,6 @@
                         only gravel roads lead to it, but the hike is worth the view.
                     </p>
                 </article>
-
                 <section>
                     <h3>More Information</h3>
                     <div class="park-expand">
@@ -146,7 +136,6 @@
                         </details>
                     </div>
                 </section>
-
                 <footer class="park-footer">
                     <p>Learn more on the <a href="https://www.nps.gov/grba/index.htm" class="nps-link">Great Basin National Park page at nps.gov</a>.</p>
                 </footer>
@@ -161,12 +150,10 @@
                         <p class="park-established">Established in 1968</p>
                     </div>
                 </header>
-
                 <figure class="park-image">
                     <img src="images/rwtreeup.webp" alt="View looking upward surrounded by towering redwood trees." loading="lazy" width="1200" height="800">
                     <figcaption>Photo: Steve Olson, National Park Service</figcaption>
                 </figure>
-
                 <article class="park-info">
                     <h3>Park Overview</h3>
                     <p>
@@ -181,7 +168,6 @@
                         apart from America's other national parks.
                     </p>
                 </article>
-
                 <article class="park-info">
                     <h3>Attractions</h3>
                     <p>
@@ -199,53 +185,51 @@
                         not permitted.
                     </p>
                 </article>
-
-                <h3>More Information</h3>
-                <section class="park-expand">
-                    <details>
-                        <summary>
-                            <img src="images/rooseveltelk.webp" alt="Two Roosevelt elks looking at each other while they graze in a field." loading="lazy" width="500" height="375">
-                            <span class="summary-label">Wildlife</span>
-                        </summary>
-                        <p>
-                            It supports 66 mammals, 280 different bird species, and
-                            being coastal allows it to protect 188 fish species. The
-                            most often seen mammal is Roosevelt elk, but it is more
-                            common to spot bald eagles and red tail hawks as they dive
-                            for food. Above is an example of two Roosevelt elks that
-                            you may come upon here.
-                        </p>
-                    </details>
-
-                    <details>
-                        <summary>
-                            <img src="images/redwoodlocation.webp" alt="A map showing RNSP is located on the California coast south of the Oregon border." loading="lazy" width="500" height="500">
-                            <span class="summary-label">Location</span>
-                        </summary>
-                        <p>
-                            The RNSP is located along the northern coast of California
-                            near the Oregon border. Together these parks protect
-                            over 139,000 acres, a significant portion of the world's
-                            remaining coastal redwoods.
-                        </p>
-                    </details>
-
-                    <details>
-                        <summary>
-                            <img src="images/antviewredwood.webp" alt="A view of a grove of redwoods from a creekbed covered in smooth river rocks and some sedge." loading="lazy" width="500" height="290">
-                            <span class="summary-label">Plants</span>
-                        </summary>
-                        <p>
-                            The RNSP is of course the home of many coastal redwoods,
-                            however it also supports many other flora within its ecosystem.
-                            Douglas-fir and Tanoak are two other trees it supports while
-                            the forest floor is populated with Sword Ferns and Huckleberry.
-                            The image shows some of the local creekbed flora sedge and
-                            300-foot Redwoods.
-                        </p>
-                    </details>
+                <section >
+                    <h3>More Information</h3>
+                    <div class="park-expand">
+                        <details>
+                            <summary>
+                                <img src="images/rooseveltelk.webp" alt="Two Roosevelt elks looking at each other while they graze in a field." loading="lazy" width="500" height="375">
+                                <span class="summary-label">Wildlife</span>
+                            </summary>
+                            <p>
+                                It supports 66 mammals, 280 different bird species, and
+                                being coastal allows it to protect 188 fish species. The
+                                most often seen mammal is Roosevelt elk, but it is more
+                                common to spot bald eagles and red tail hawks as they dive
+                                for food. Above is an example of two Roosevelt elks that
+                                you may come upon here.
+                            </p>
+                        </details>
+                        <details>
+                            <summary>
+                                <img src="images/redwoodlocation.webp" alt="A map showing RNSP is located on the California coast south of the Oregon border." loading="lazy" width="500" height="500">
+                                <span class="summary-label">Location</span>
+                            </summary>
+                            <p>
+                                The RNSP is located along the northern coast of California
+                                near the Oregon border. Together these parks protect
+                                over 139,000 acres, a significant portion of the world's
+                                remaining coastal redwoods.
+                            </p>
+                        </details>
+                        <details>
+                            <summary>
+                                <img src="images/antviewredwood.webp" alt="A view of a grove of redwoods from a creekbed covered in smooth river rocks and some sedge." loading="lazy" width="500" height="290">
+                                <span class="summary-label">Plants</span>
+                            </summary>
+                            <p>
+                                The RNSP is of course the home of many coastal redwoods,
+                                however it also supports many other flora within its ecosystem.
+                                Douglas-fir and Tanoak are two other trees it supports while
+                                the forest floor is populated with Sword Ferns and Huckleberry.
+                                The image shows some of the local creekbed flora sedge and
+                                300-foot Redwoods.
+                            </p>
+                        </details>
+                    </div> 
                 </section>
-
                 <footer class="park-footer">
                     <p>
                         Learn more on the
@@ -263,12 +247,10 @@
                         <p class="park-established">Established in 1872</p>
                     </div>
                 </header>
-
                 <figure class="park-image">
                     <img src="images/yssunset.webp" alt="Sun setting over a mountain range at Yellowstone National Park." loading="lazy" width="1200" height="800">
                     <figcaption>Photo: Jacob W. Frank, National Park Service</figcaption>
                 </figure>
-
                 <article class="park-info">
                     <h3>Park Overview</h3>
                     <p>
@@ -281,7 +263,6 @@
                         through the area throughout the year.
                     </p>
                 </article>
-
                 <article class="park-info">
                     <h3>Attractions</h3>
                     <p>
@@ -300,51 +281,51 @@
                         that leads to yet another beautiful view from the Grand Prismatic Overlook.
                     </p>
                 </article>
+                <section>
+                    <h3>More Information</h3>
+                    <div class="park-expand">
+                        <details>
+                            <summary>
+                                <img src="images/cinnamonbear.webp" alt="A Cinnamon bear looking around while migrating through the park." loading="lazy" width="500" height="303">
+                                <span class="summary-label">Wildlife</span>
+                            </summary>
+                            <p>
+                                It is home to 67 different mammals, almost 300 bird species, 6 reptiles
+                                and 16 fish species. The most common are elk, bison, mule deer, beaver, 
+                                and yellow-bellied marmot. Grizzlies and black bears also rule as the 
+                                area's top predators. The image above shows a Cinnamon bear, a less 
+                                known species that resides in Yellowstone.
+                            </p>
+                        </details>
 
-                <h3>More Information</h3>
-                <section class="park-expand">
-                    <details>
-                        <summary>
-                            <img src="images/cinnamonbear.webp" alt="A Cinnamon bear looking around while migrating through the park." loading="lazy" width="500" height="303">
-                            <span class="summary-label">Wildlife</span>
-                        </summary>
-                        <p>
-                            It is home to 67 different mammals, almost 300 bird species, 6 reptiles
-                            and 16 fish species. The most common are elk, bison, mule deer, beaver, 
-                            and yellow-bellied marmot. Grizzlies and black bears also rule as the 
-                            area's top predators. The image above shows a Cinnamon bear, a less 
-                            known species that resides in Yellowstone.
-                        </p>
-                    </details>
+                        <details>
+                            <summary>
+                                <img src="images/yellowstonelocation.webp" alt="A map showing Yellowstone is located mostly in Wyoming, but crosses the Montana and Idaho borders" loading="lazy" width="500" height="500">
+                                <span class="summary-label">Location</span>
+                            </summary>
+                            <p>
+                                Yellowstone National Park is located primarily in the
+                                northwest corner of Wyoming, with pieces crossing the
+                                Montana and Idaho borders. It spans 2,219,774 acres
+                                of protected land (<strong>HUGE</strong>).
+                            </p>
+                        </details>
 
-                    <details>
-                        <summary>
-                            <img src="images/yellowstonelocation.webp" alt="A map showing Yellowstone is located mostly in Wyoming, but crosses the Montana and Idaho borders" loading="lazy" width="500" height="500">
-                            <span class="summary-label">Location</span>
-                        </summary>
-                        <p>
-                            Yellowstone National Park is located primarily in the
-                            northwest corner of Wyoming, with pieces crossing the
-                            Montana and Idaho borders. It spans 2,219,774 acres
-                            of protected land (<strong>HUGE</strong>).
-                        </p>
-                    </details>
-
-                    <details>
-                        <summary>
-                            <img src="images/basalmroot.webp" alt="A patch of balsamroot flourishing within Yellowstone valley." loading="lazy" width="500" height="333">
-                            <span class="summary-label">Plants</span>
-                        </summary>
-                        <p>
-                            Yellowstone's wildlife depends on a wide variety of plants, 
-                            including many wildflowers. Three plants that are only
-                            found in the park are Ross's bentgrass, Yellowstone sand
-                            verbena, and Yellowstone sulfur wild buckwheat. The image is
-                            of some balsamroot, a native wildflower to the park.
-                        </p>
-                    </details>
+                        <details>
+                            <summary>
+                                <img src="images/basalmroot.webp" alt="A patch of balsamroot flourishing within Yellowstone valley." loading="lazy" width="500" height="333">
+                                <span class="summary-label">Plants</span>
+                            </summary>
+                            <p>
+                                Yellowstone's wildlife depends on a wide variety of plants, 
+                                including many wildflowers. Three plants that are only
+                                found in the park are Ross's bentgrass, Yellowstone sand
+                                verbena, and Yellowstone sulfur wild buckwheat. The image is
+                                of some balsamroot, a native wildflower to the park.
+                            </p>
+                        </details>
+                    </div>
                 </section>
-
                 <footer class="park-footer">
                     <p>
                         Learn more on the
@@ -362,6 +343,5 @@
                 <a href="https://www.nps.gov" class="nps-link">the National Park Service website (nps.gov)</a>. Card photos: NPS, photographers listed on each park's nps.gov gallery.</small>
             </p>
         </footer>
-
     </body>
 </html>
