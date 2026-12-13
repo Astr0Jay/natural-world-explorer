@@ -141,8 +141,6 @@ nav :focus-visible {
     margin-top: 10px;
     width: auto;
     object-fit: contain;
-    filter: invert(100%);
-    transform: scaleY(-1);
 }
 
 nav ul {
