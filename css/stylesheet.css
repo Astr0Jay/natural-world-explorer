@@ -80,6 +80,17 @@ h2 {
 }
 
 h3 {
+    color: var(--golden-color);
+    font-style: italic;
+    font-weight: bold;
+}
+
+h4{
+    color: var(--muted-color);
+    font-weight: bolder;
+}
+
+h5{
     color: var(--heading-color);
     font-size: 1.5rem;
     margin-bottom: 10px;
@@ -275,17 +286,6 @@ nav a:hover {
     flex-wrap: wrap;
     font-size: 1rem;
     margin: auto;
-}
-
-.park-nickname {
-    color: var(--golden-color);
-    font-style: italic;
-    font-weight: bold;
-}
-
-.park-established {
-    color: var(--muted-color);
-    font-weight: bolder;
 }
 
 .park-image {
