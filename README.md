@@ -44,5 +44,5 @@ I also used AI to make the skeleton for my .css file. By this, I mean it formed 
 I did have to change it a bit as I realized some were unneeded and others I made new sections for as I progressed, but each styling choice I had made.
 Not sure if this is an ai site, but I did use a hexadecimal color palette website for help with my color schemes.
 All information and images I wrote and researched on my own.
-Lastly, I had AI check to make sure I met all the project requirements with what I had finalized.
+Lastly, I had an AI check to make sure I met all the project requirements with what I had finalized.
 It didn't tell me exactly how to fix each piece but only highlighted when requirements I had skipped over.
