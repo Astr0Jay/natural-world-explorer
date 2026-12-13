@@ -19,7 +19,7 @@ const themeButton = document.getElementById("theme-toggle");
 
 function setTheme(isDark) {
     document.body.classList.toggle("dark-mode", isDark);
-    themeButton.setAttribute("aria-pressed", String(isDark));
+    themeButton.textContent = isDark ? "Light mode" : "Dark mode";
 }
 
 const savedTheme = readStorage("theme");

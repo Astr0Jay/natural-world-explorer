@@ -7,7 +7,7 @@
     --button-text: #314a3c;
     --section-bg: #fffdf7;
     --heading-color: #344e3b;
-    --golden-color: #8F6D38;
+    --golden-color: #6D532C;
     --bright-golden-color: #d8bd83;
     --golden-hover: #e8d7ab;
     --card-bg: #f0eee5;
@@ -28,6 +28,7 @@ body.dark-mode {
     --text-color: #e2e8df;
     --section-bg: #29382f;
     --heading-color: #c4d5bd;
+    --golden-color: #D9C1A0;
     --card-bg: #35463a;
     --border-color: #718b6b;
     --link-color: #b3cda5;
@@ -69,7 +70,7 @@ h1 {
 }
 
 h1 em {
-    color: var(--golden-color);
+    color: #BD9C42;
     letter-spacing: -.025em;
 }
 
@@ -176,6 +177,8 @@ nav a:hover {
     font-weight: bold;
     cursor: pointer;
     transition: background-color 0.2s ease;
+    min-width: 7.5rem;
+    text-align: center;
 }
 
 #theme-toggle:hover,
@@ -268,7 +271,7 @@ nav a:hover {
 }
 
 .park-section > header p{
-    font-size: 24px;
+    font-size: 18px;
 }
 
 .park-meta {
