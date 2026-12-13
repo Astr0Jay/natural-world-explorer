@@ -38,11 +38,11 @@ Running through the web & mobile:
 I had several users test this as it was my biggest concern.
 
 AI use:
-I used AI to help me come up with my original page structure, but I think only a little bit of that stayed throughout the project. Most ended up getting scrapped.
-When I ran into error messages with Lighthouse I did ask the AI what they could possibly mean, because I could not decipher Lighthouse's UI and information.
-I also used AI to make the skeleton for my .css file. By this, I mean it formed each of the sections based on the content of my html file, but did not fill in any stylings or settings.
-I did have to change it a bit as I realized some were unneeded and others I made new sections for as I progressed, but each styling choice I had made.
-Not sure if this is an ai site, but I did use a hexadecimal color palette website for help with my color schemes.
-All information and images I wrote and researched on my own.
-Lastly, I had an AI check to make sure I met all the project requirements with what I had finalized.
+I used AI to help me come up with my original page structure, but I think only a little bit of that stayed throughout the project. 
+Most ended up getting scrapped. When I ran into error messages with Lighthouse I did ask the AI what they could possibly mean, because I could not decipher Lighthouse's UI and information. 
+I also used AI to make the skeleton for my .css file. By this, I mean it formed each of the sections based on the content of my html file, but did not fill in any stylings or settings. 
+I did have to change it a bit as I realized some were unneeded and others I made new sections for as I progressed, but each styling choice was made and typed by me. 
+Not sure if this is an AI site, but I did use a hexadecimal color palette website for help with my color schemes. 
+All information, images, and code I wrote and researched on my own. 
+Lastly, I had an AI check to make sure I met all the project requirements with what I had finalized. 
 It didn't tell me exactly how to fix each piece but only highlighted when requirements I had skipped over.
