@@ -102,7 +102,7 @@ window.addEventListener("scroll", function () {
 
         navAnchors.forEach(function (link) {
             if (link.getAttribute("href") === "#" + current) {
-                link.setAttribute("aria-current", "true");
+                link.setAttribute("aria-current", "location");
             } else {
                 link.removeAttribute("aria-current");
             }
@@ -114,7 +114,7 @@ window.addEventListener("scroll", function () {
     }, 100);
 });
 
-// Restores position on load
+// Restores position on reload
 window.addEventListener("load", function () {
     const hash = location.hash.slice(1);
     if (hash) {

@@ -163,8 +163,7 @@ nav a:hover {
     text-decoration: underline;
 }
 
-#theme-toggle,
-.menu-toggle {
+#theme-toggle {
     background-color: var(--bright-golden-color);
     color: var(--button-text);
     border: none;
@@ -179,14 +178,10 @@ nav a:hover {
     text-align: center;
 }
 
-#theme-toggle:hover,
-.menu-toggle:hover {
+#theme-toggle:hover {
     background-color: var(--golden-hover);
 }
 
-.menu-toggle {
-    display: none;
-}
 
 .park-home {
     width: 100%;
