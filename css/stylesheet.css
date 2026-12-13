@@ -7,7 +7,7 @@
     --button-text: #314a3c;
     --section-bg: #fffdf7;
     --heading-color: #344e3b;
-    --golden-color: #a17b40;
+    --golden-color: #8F6D38;
     --bright-golden-color: #d8bd83;
     --golden-hover: #e8d7ab;
     --card-bg: #f0eee5;
@@ -141,6 +141,7 @@ nav :focus-visible {
     width: auto;
     object-fit: contain;
     filter: invert(100%);
+    transform: scaleY(-1);
 }
 
 nav ul {
@@ -264,6 +265,10 @@ nav a:hover {
     max-width: 1100px;
     margin: 40px auto;
     scroll-margin-top: 70px;
+}
+
+.park-section > header p{
+    font-size: 24px;
 }
 
 .park-meta {
