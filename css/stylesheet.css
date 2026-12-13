@@ -196,7 +196,7 @@ nav a:hover {
     align-items: center;
     position: relative;
     overflow: hidden;
-    background: var(--button-text) url('../resources/moonoveralaskarange.webp') center / cover no-repeat;
+    background: var(--button-text) url('../images/moonoveralaskarange.webp') center / cover no-repeat;
 }
 
 .park-home-shade {
