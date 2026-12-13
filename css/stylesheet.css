@@ -4,7 +4,7 @@
     --page-bg: #f4f1e8;
     --home-header: #d4ddcf;
     --text-color: #303a32;
-    --button-text: #314a3c;
+    --button-text: #2f4a38;
     --section-bg: #fffdf7;
     --heading-color: #344e3b;
     --golden-color: #6D532C;
@@ -27,7 +27,7 @@ body.dark-mode {
     --page-bg: #1c2721;
     --text-color: #e2e8df;
     --button-text: #d8bd83;
-    --section-bg: #29382f;
+    --section-bg: #2f4a38;
     --heading-color: #c4d5bd;
     --golden-color: #D9C1A0;
     --bright-golden-color: #314a3c;
@@ -36,6 +36,7 @@ body.dark-mode {
     --link-color: #b3cda5;
     --link-hover: #e8d7ab;
     --muted-color: #c4cbc1;
+    --nav-bg: #d8bd83;
     --focus-color: #ffd966;
 }
 
